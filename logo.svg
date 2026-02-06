@@ -1,0 +1,8 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect x="50" y="50" width="300" height="300" rx="40" ry="40" fill="#2D5A27" />
+  
+  <g stroke="white" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M200 320 V220" stroke-width="6" /> <path d="M200 220 C160 200 120 220 100 180" /> <path d="M200 220 C240 200 280 220 300 180" /> <path d="M200 240 C170 230 140 250 120 230" /> <path d="M200 240 C230 230 260 250 280 230" /> <path d="M200 190 C180 160 150 150 160 120" /> <path d="M200 190 C220 160 250 150 240 120" /> </g>
+
+  <text x="200" y="420" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="64" fill="#2D5A27" text-anchor="middle">alin</text>
+</svg>
